@@ -37,6 +37,7 @@ iPhone・iPadを横向きに置いて、置き時計としてお使いいただ�
 - 時刻表示（アナログ・デジタル。デジタルは秒の表示も選べます）
 - 日付表示（西暦・和暦・曜日）
 - 祝日表示（祝日の日は祝日名を表示）
+- 日付と時刻のフォント・文字の大きさは、設定画面で変更できます
 
 ### カレンダー画面
 
@@ -54,10 +55,12 @@ iPhone・iPadを横向きに置いて、置き時計としてお使いいただ�
 
 | 項目 | 内容 |
 |---|---|
-| 背景 | 「標準」「写真」「プリセット」から選べます。「写真」はカメラロールから、「プリセット」は本アプリに用意した画像から選びます。「暗さ」で背景を暗くして、時刻を読みやすくできます。 |
+| 背景 | 「標準」「写真」「プリセット」から選べます。「写真」はカメラロールから、「プリセット」は本アプリに用意した画像から選びます。「暗さ」で背景を暗くして、時刻を読みやすくできます。「写真」の場合は「表示範囲を調整…」で、ピンチで拡大・縮小、ドラッグで位置を変えて、表示する部分を調整できます。 |
 | アクセントカラー | 文字盤の12時・3時・6時・9時の点の色を、候補の色または好きな色から選べます。 |
 | 表示形式 | 「アナログ」「アナログ＋デジタル」「デジタル」から選べます。デジタル時計の時刻は「時:分」と「時:分:秒」から選べます。 |
+| フォント・文字サイズ | 「フォント」で、時計画面の日付と時刻のフォントを、ゴシック・明朝・手書き風など21種類から選べます。「文字の大きさ」で、日付と時刻の大きさをそれぞれ50〜150%で調整できます。 |
 | ウィジェット | プレミアム（有料）の登録画面です。 |
+| ロック画面の表示 | ロック画面の時計の上のウィジェットが1行に入りきらないときに、「祝日」と「六曜」のどちらを残すかを選べます（初期設定は「祝日を優先」）。プレミアムに登録している場合に設定できます。 |
 | 画面をスリープさせない | オンにすると、本アプリを開いている間は自動ロックされません（初期設定はオン）。電池の減りが早くなるため、充電しながらのご利用をおすすめします。 |
 
 ### ウィジェット（プレミアム）
@@ -68,9 +71,11 @@ iPhone・iPadを横向きに置いて、置き時計としてお使いいただ�
 |---|---|
 | ホーム画面（小） | アナログ時計（時針・分針）。表示形式を「デジタル」にしている場合はデジタル時計を表示します。 |
 | ホーム画面（中） | 年（和暦）・月日・曜日、祝日の日は祝日名を表示します。背景に写真やプリセットを設定している場合は、その画像を背景にします。 |
-| ロック画面 | 西暦と和暦、祝日の日は祝日名を表示します。 |
+| ロック画面（時計の下） | 西暦と和暦、祝日の日は祝日名を表示します。 |
+| ロック画面（時計の上） | 和暦・祝日・六曜を1行で表示します（例：令和8年 山の日 仏滅）。入りきらない場合は、設定画面の「ロック画面の表示」に合わせて短くします。 |
 
 ※ ウィジェットの時計は1分ごとの更新のため、秒針は表示しません。
+※ ウィジェットは標準のフォントで表示します（設定画面で選んだフォントは、時計画面に使われます）。
 
 ### 祝日データの自動更新
 
@@ -118,11 +123,44 @@ iPhone・iPadを横向きに置いて、置き時計としてお使いいただ�
 
 設定画面の「画面をスリープさせない」がオフになっている可能性があります。オンにすると、本アプリを開いている間は自動ロックされません。
 
+### 時刻を「時:分:秒」で表示していると、時刻の文字が大きくならない
+
+秒を表示しているときは、時刻を画面に収まる最大の大きさで表示しています。そのため、「文字の大きさ」を100%より大きくしても変わりません。100%より小さくすることはできます。
+
 ### 背景を白または黒に固定したい
 
 背景が「標準」の場合、背景は端末のテーマ設定（ライトモード・ダークモード）に合わせて変わります。
 固定したい場合は、端末本体のテーマを変更してください。
 背景に写真やプリセットを設定している場合は、画像の上でも読みやすいよう、文字と針は白で表示します。
+
+## 【フォントについて】
+
+本アプリには、Google Fonts で公開されている以下のフォントを含めています。
+いずれも [SIL Open Font License 1.1](https://openfontlicense.org) のもとで提供されています。
+
+| フォント | 著作権表示 |
+|---|---|
+| DotGothic16 | Copyright 2020 The DotGothic16 Project Authors |
+| Mochiy Pop One | Copyright 2020 The MochiyPop Project Authors |
+| RocknRoll One | Copyright 2020 The RocknRoll Project Authors |
+| Stick | Copyright 2020 The Stick Project Authors |
+| WDXL Lubrifont JP N | Copyright 2025 The WDXL Lubrifont Project Authors |
+| Yusei Magic | Copyright 2020 The Yusei Magic Project Authors |
+| Zen Kurenaido | Copyright 2021 The Zen Kurenaido Project Authors |
+| Zen Maru Gothic | Copyright 2021 The Zen Maru Gothic Authors |
+| Hina Mincho | Copyright 2020 The Hina Mincho Project Authors |
+| Kaisei Decol | Copyright 2020 The Kaisei Project Authors |
+| Kaisei HarunoUmi | Copyright 2020 The Kaisei Project Authors |
+| Kaisei Tokumin | Copyright 2020 The Kaisei Project Authors |
+| Kiwi Maru | Copyright 2020 The Kiwi Maru Project Authors |
+| New Tegomin | Copyright 2020 The New Tegomin Project Authors |
+| Noto Serif JP | (c) 2017-2024 Adobe |
+| Yuji Boku | Copyright 2021 The Yuji Project Authors |
+| Yuji Syuku | Copyright 2021 The Yuji Project Authors |
+| Dela Gothic One | Copyright 2020 The Dela Gothic Project Authors |
+| Potta One | Copyright 2020 The Potta Project Authors |
+| Reggae One | Copyright 2020 The Reggae Project Authors |
+| Hachi Maru Pop | Copyright 2020 The Hachi Maru Pop Project Authors |
 
 ## 【プライバシーポリシー】
 
@@ -135,4 +173,4 @@ iPhone・iPadを横向きに置いて、置き時計としてお使いいただ�
 - 開発者名：YUU KUDOU
 - 連絡先：habitablezone7629@yahoo.co.jp
 
-改訂日：2026年12月9日
+改訂日：2026年12月15日
